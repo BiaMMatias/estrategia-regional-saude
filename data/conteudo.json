@@ -1,0 +1,116 @@
+{
+  "titulo": "Estratégia Regional",
+  "subtitulo": "Projeto Saúde Redes • versão web",
+  "versao": "v0.1 (esqueleto)",
+  "data": "2026-01-29",
+
+  "hero": {
+    "pill": "Estratégia Regional",
+    "titulo": "Região Norte do Amapá",
+    "lead": "Documento orientador para pactuação, planejamento e monitoramento regional."
+  },
+
+  "meta": {
+    "regiao": "Região Norte do Amapá",
+    "periodo": "2025–2026",
+    "municipios": ["Amapá", "Calçoene", "Oiapoque", "Pracuúba", "Tartarugalzinho"]
+  },
+
+  "atores": {
+    "gtRegional": [],
+    "atoresEnvolvidos": []
+  },
+
+  "apresentacao": {
+    "paragrafos": [
+      "Placeholder: texto de apresentação do documento.",
+      "Placeholder: papel da estratégia regional no Saúde Redes."
+    ]
+  },
+
+  "regiao": {
+    "sintese": [
+      "Placeholder: características essenciais da região.",
+      "Placeholder: organização da rede, desafios territoriais, etc."
+    ],
+    "municipiosResumo": [
+      { "nome": "Amapá", "resumo": "Placeholder." },
+      { "nome": "Calçoene", "resumo": "Placeholder." },
+      { "nome": "Oiapoque", "resumo": "Placeholder." },
+      { "nome": "Pracuúba", "resumo": "Placeholder." },
+      { "nome": "Tartarugalzinho", "resumo": "Placeholder." }
+    ]
+  },
+
+  "analise": {
+    "problemasFinalisticos": [],
+    "efeitos": []
+  },
+
+  "priorizacao": {
+    "processo": [
+      "Placeholder: como foi o processo (método, critérios, oficinas, GT)."
+    ],
+    "prioridades": [
+      {
+        "titulo": "Prioridade sanitária (placeholder)",
+        "descricao": "Descrição breve (placeholder).",
+        "justificativa": "Justificativa (placeholder)."
+      }
+    ]
+  },
+
+  "fatores": {
+    "sintese": {
+      "imediatos": [],
+      "intermediarios": [],
+      "estruturais": []
+    },
+    "porMunicipio": [
+      { "municipio": "Amapá", "fatores": [] },
+      { "municipio": "Calçoene", "fatores": [] },
+      { "municipio": "Oiapoque", "fatores": [] },
+      { "municipio": "Pracuúba", "fatores": [] },
+      { "municipio": "Tartarugalzinho", "fatores": [] }
+    ]
+  },
+
+  "objetivos": {
+    "lista": [],
+    "factibilidade": [
+      "Placeholder: análise de factibilidade/eficácia (condições, recursos, linha de base, indicadores)."
+    ]
+  },
+
+  "visaoFuturo": [
+    {
+      "prioridade": "Prioridade X (placeholder)",
+      "descricao": "Como fica a região quando a prioridade é enfrentada (placeholder).",
+      "marcos": ["Marco 1 (placeholder)", "Marco 2 (placeholder)"]
+    }
+  ],
+
+  "compromissos": [
+    {
+      "municipio": "Amapá",
+      "prioridade": "Prioridade X (placeholder)",
+      "compromissos": "Placeholder.",
+      "responsaveis": "Placeholder.",
+      "prazo": "Placeholder."
+    }
+  ],
+
+  "epilogo": {
+    "recomendacoes": [
+      "Placeholder: recomendações para Plano Municipal/Estadual e Programações Anuais."
+    ],
+    "cir": [
+      "Placeholder: declaração de compromisso e encaminhamento para aprovação na CIR."
+    ]
+  },
+
+  "anexos": [
+    { "titulo": "Caderno de Informações — Parte 1 (Dimensão Epidemiológica)", "link": "#" },
+    { "titulo": "Caderno de Informações — Parte 2 (Dimensão Acesso)", "link": "#" }
+  ]
+}
